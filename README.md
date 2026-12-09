@@ -1,5 +1,10 @@
 # lodge-egress
 
+[![PyPI](https://img.shields.io/pypi/v/lodge-egress)](https://pypi.org/project/lodge-egress/)
+[![Python](https://img.shields.io/pypi/pyversions/lodge-egress)](https://pypi.org/project/lodge-egress/)
+[![ci](https://github.com/lodge-data/lodge-egress/actions/workflows/ci.yml/badge.svg)](https://github.com/lodge-data/lodge-egress/actions/workflows/ci.yml)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 SSRF-safe outbound HTTP for Python servers that fetch URLs other people name.
 
 If your server fetches a URL that a user, a webhook config, or an LLM agent
@@ -208,6 +213,17 @@ if it were complete. A negative `max_bytes` is refused.
 pip install -e '.[test]'
 pytest
 ```
+
+## From Lodge
+
+`lodge-egress` is maintained by [Lodge](https://lodgelabs.ai), which
+runs it in production. Lodge's other open-source pieces:
+
+- [`lodge-verbatim`](https://github.com/lodge-data/lodge-verbatim): prove a quoted passage is really in its source
+- [`lodge-mutation-gate`](https://github.com/lodge-data/lodge-mutation-gate): fail a PR whose new guard lines no test covers
+- [`lodge-linkage`](https://github.com/lodge-data/lodge-linkage): Fellegi-Sunter record linkage with an undecided band
+- [`gpu-graph`](https://github.com/lodge-data/gpu-graph): million-node graphs in the browser,
+  live in the [quantum exposure map](https://quantum.lodgelabs.ai)
 
 ## License
 
